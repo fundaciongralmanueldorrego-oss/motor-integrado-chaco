@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-11-29T12:28:04+00:00",
+  "summary": "31/31 conectores respondieron; 0 errores; 3 nuevas referencias; 8 estudios documentados. Las referencias no son evidencia validada.",
+  "sources": [
+    {
+      "source": "AR Labs",
+      "status": "ok",
+      "detected": 2,
+      "new": 0
+    },
+    {
+      "source": "CB Global Data",
+      "status": "ok",
+      "detected": 2,
+      "new": 0
+    },
+    {
+      "source": "Solmoirago",
+      "status": "ok",
+      "detected": 1,
+      "new": 0
+    },
+    {
+      "source": "Consultora del Interior",
+      "status": "ok",
+      "detected": 1,
+      "new": 0
+    },
+    {
+      "source": "INDICUS",
+      "status": "no_candidates",
+      "detected": 0,
+      "new": 0
+    },
+    {
+      "source": "Consultora Litoral",
+      "status": "no_candidates",
+      "detected": 0,
+      "new": 0
+    },
+    {
+      "source": "Gargol",
+      "status": "no_candidates",
+      "detected": 0,
+      "new": 0
+    },
+    {
+      "source": "QSocialNow",
+      "status": "no_candidates",
+      "detected": 0,
+      "new": 0
+    },
+    {
+      "source": "ISEPCi",
+      "status": "ok",
+      "detected": 1,
+      "new": 0
+    },
+    {
+      "source": "UNNE / CONICET",
+      "status": "no_candidates",
+      "detected": 0,
+      "new": 0
+    },
+    {
+      "source": "Defensoría del Pueblo",
+      "status": "no_candidates",
+      "detected": 0,
+      "new": 0
+    },
+    {
+      "source": "Organismos públicos",
+      "status": "no_candidates",
+      "detected": 0,
+      "new": 0
+    },
+    {
+      "source": "Diario Norte",
+      "status": "no_candidates",
+      "detected": 0,
+      "new": 0
+    },
+    {
+      "source": "Chaco Ahora",
+      "status": "no_candidates",
+      "detected": 0,
+      "new": 0
+    },
+    {
+      "source": "La Voz del Chaco",
+      "status": "no_candidates",
+      "detected": 0,
+      "new": 0
+    },
+    {
+      "source": "Noticias Chaco",
+      "status": "no_candidates",
+      "detected": 0,
+      "new": 0
+    },
+    {
+      "source": "Chaco Prensa",
+      "status": "no_candidates",
+      "detected": 0,
+      "new": 0
+    },
+    {
+      "source": "DataChaco",
+      "status": "no_candidates",
+      "detected": 0,
+      "new": 0
+    },
+    {
+      "source": "Diario TAG",
+      "status": "no_candidates",
+      "detected": 0,
+      "new": 0
+    },
+    {
+      "source": "EsChaco",
+      "status": "no_candidates",
+      "detected": 0,
+      "new": 0
+    },
+    {
+      "source": "Chaco Día por Día",
+      "status": "ok",
+      "detected": 2,
+      "new": 1
+    },
+    {
+      "source": "Otras consultoras",
+      "status": "ok",
+      "detected": 5,
+      "new": 0
+    },
+    {
+      "source": "Seguridad",
+      "status": "no_candidates",
+      "detected": 0,
+      "new": 0
+    },
+    {
+      "source": "Infraestructura",
+      "status": "ok",
+      "detected": 2,
+      "new": 1
+    },
+    {
+      "source": "Agua y energía",
+      "status": "ok",
+      "detected": 2,
+      "new": 0
+    },
+    {
+      "source": "Salud",
+      "status": "ok",
+      "detected": 13,
+      "new": 0
+    },
+    {
+      "source": "Educación",
+      "status": "no_candidates",
+      "detected": 0,
+      "new": 0
+    },
+    {
+      "source": "Empleo y economía",
+      "status": "ok",
+      "detected": 1,
+      "new": 0
+    },
+    {
+      "source": "Vivienda",
+      "status": "ok",
+      "detected": 2,
+      "new": 0
+    },
+    {
+      "source": "Transporte",
+      "status": "ok",
+      "detected": 4,
+      "new": 1
+    },
+    {
+      "source": "INDEC",
+      "status": "no_candidates",
+      "detected": 0,
+      "new": 0
+    }
+  ],
+  "extraction": [],
+  "excluded": 9
+}
