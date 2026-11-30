@@ -1,0 +1,85 @@
+
+> motor-integrado-chaco@2.0.0 test
+> node tests/test.mjs && node tests/test-integracion.mjs && node tests/test-server.mjs && node tests/test-quality.mjs && node tests/test-web.mjs && node tests/test-expediente.mjs
+
+seguridad 9 registros, 1 alternativas preliminares
+salud 45 registros, 3 alternativas preliminares
+educación 8 registros, 4 alternativas preliminares
+empleo 12 registros, 2 alternativas preliminares
+vivienda 14 registros, 4 alternativas preliminares
+desarrollo económico 214 registros, 1 alternativas preliminares
+Pavimentación: {
+  "coverage": {
+    "OPGC": {
+      "state": "error",
+      "count": 0,
+      "partial": false,
+      "local": 0,
+      "message": "No disponible en prueba local",
+      "sourceCheckedAt": null,
+      "sourceHealth": null,
+      "received": 0
+    },
+    "MOP": {
+      "state": "ok",
+      "count": 0,
+      "partial": false,
+      "local": 0,
+      "message": null,
+      "sourceCheckedAt": null,
+      "sourceHealth": null,
+      "received": 8
+    },
+    "SIO": {
+      "state": "ok",
+      "count": 0,
+      "partial": false,
+      "local": 0,
+      "message": null,
+      "sourceCheckedAt": null,
+      "sourceHealth": null,
+      "received": 418
+    },
+    "BEPP": {
+      "state": "ok",
+      "count": 2,
+      "partial": false,
+      "local": 0,
+      "message": null,
+      "sourceCheckedAt": null,
+      "sourceHealth": null,
+      "received": 12
+    }
+  },
+  "alternatives": [
+    "Pavimentación de calles residenciales",
+    "Hábitat: mejoramiento integral de barrios"
+  ],
+  "findings": [
+    {
+      "text": "No se recuperaron indicadores municipales directamente vinculados al tema; la magnitud local no queda establecida.",
+      "evidence": [],
+      "rule": "GAP-01: ausencia de evidencia recuperada, no ausencia del problema"
+    },
+    {
+      "text": "No se recuperaron mediciones locales directas sobre la demanda estudiada.",
+      "evidence": [],
+      "rule": "GAP-02"
+    },
+    {
+      "text": "La competencia jurídica y vigencia aplicable requieren verificar los textos originales.",
+      "evidence": [],
+      "rule": "OPGC-01: metadatos no certifican competencia ni vigencia"
+    }
+  ]
+}
+Pruebas superadas. Datos de ZIP locales; no prueba de producción.
+(node:2080) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+OK: integración local con API OPGC original, SQLite/FTS5, tres JSON reales de los ZIP y norma sintética de prueba. No es una prueba de producción.
+(node:2091) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+OK: middleware, fuentes simuladas con JSON originales, consultas, detección y biblioteca con SQLite local. No es Cloudflare producción.
+OK: pertinencia, geografía, documentos oficiales revisados, propuestas condicionadas, separación de referencias no verificadas y exportación Word. Conexiones externas simuladas; no prueba de producción.
+OK: búsqueda ampliada, impuestos, diversidad, clasificación de fragmentos, fuentes caídas, límites y exportación; HTTP simulado, sin validar disponibilidad real.
+OK: expansión de niñez e impuestos, seis canales, candidatos no validados, descarga binaria, enlaces, fallos auditados y ZIP. HTTP externo simulado.
