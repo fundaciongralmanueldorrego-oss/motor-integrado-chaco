@@ -14,3 +14,7 @@ La cobertura depende de los servicios gratuitos y de que sus sitios permitan con
 
 PRUEBAS
 npm test (Node 22): seis suites superadas. Incluye integración con catálogos originales, datos jurídicos de ensayo, fuentes HTTP simuladas, sinónimos de niñez, clasificación, recuperación de adjuntos, fallos de fuentes, exportación ZIP con archivos binarios. unzip -t: correcto para expediente de ensayo. No se verificaron conexiones externas reales en Cloudflare; el entorno de desarrollo no tiene acceso de red a esos sitios. No se afirma que la cobertura en producción sea suficiente.
+
+
+COORDINADOR 2.1 — INTEGRACIÓN CON SUPERVISOR
+Antes de consultar los catálogos, se lee la API pública de estado del Supervisor. Si el estado es parcial, erróneo o no verificable, se priorizan los grupos complementarios correspondientes; se mantienen todas las consultas directas y los seis grupos externos. El control no certifica la validez documental. El ZIP incorpora 00-SUPERVISOR.json, la auditoría y las limitaciones para El Informante. Si el Supervisor falla o el control tiene más de 75 minutos, la investigación continúa con advertencias. No se requiere token, base adicional ni nueva variable de entorno. No se modifican los cuatro sistemas originales. Desplegar el directorio existente Motor_Integrado_2.0 en Pages.
