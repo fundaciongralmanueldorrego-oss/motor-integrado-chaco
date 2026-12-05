@@ -1,10 +1,10 @@
 {
   "name": "motor-integrado-chaco",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node tests/test.mjs && node tests/test-integracion.mjs && node tests/test-server.mjs && node tests/test-quality.mjs && node tests/test-web.mjs && node tests/test-expediente.mjs && node tests/test-supervisor.mjs"
+    "test": "node tests/test.mjs && node tests/test-integracion.mjs && node tests/test-server.mjs && node tests/test-quality.mjs && node tests/test-web.mjs && node tests/test-expediente.mjs && node tests/test-supervisor.mjs && node tests/test-coordination.mjs"
   },
   "engines": {
     "node": ">=22"

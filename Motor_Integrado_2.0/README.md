@@ -18,3 +18,7 @@ npm test (Node 22): seis suites superadas. Incluye integración con catálogos o
 
 COORDINADOR 2.1 — INTEGRACIÓN CON SUPERVISOR
 Antes de consultar los catálogos, se lee la API pública de estado del Supervisor. Si el estado es parcial, erróneo o no verificable, se priorizan los grupos complementarios correspondientes; se mantienen todas las consultas directas y los seis grupos externos. El control no certifica la validez documental. El ZIP incorpora 00-SUPERVISOR.json, la auditoría y las limitaciones para El Informante. Si el Supervisor falla o el control tiene más de 75 minutos, la investigación continúa con advertencias. No se requiere token, base adicional ni nueva variable de entorno. No se modifican los cuatro sistemas originales. Desplegar el directorio existente Motor_Integrado_2.0 en Pages.
+
+
+COORDINADOR 2.2 — COBERTURA Y SEGUNDA RONDA
+Evalúa los seis grupos por disponibilidad de referencias, diversidad de dominios y menciones territoriales. Prioriza hasta dos grupos insuficientes y realiza una segunda búsqueda acotada por sinónimos y fuentes específicas, manteniendo el tema original. Los filtros no acreditan suficiencia ni representatividad. Señala posibles inconsistencias numéricas en observaciones SIO con metadatos comparables. El ZIP incluye 00-ENTREGA-INFORMANTE.json con registros, cobertura, intentos, limitaciones y posibles inconsistencias. El expediente sigue siendo generado mediante la interfaz y no se transmite automáticamente. No extrae texto PDF ni certifica contenido. No requiere nueva base ni API paga.
